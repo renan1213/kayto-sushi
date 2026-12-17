@@ -17,7 +17,7 @@ if(intro&&!seen){
   const book=qs('#inBook');let opened=false;
   addEventListener('pointermove',e=>{if(opened||e.pointerType==='touch')return;book.style.setProperty('--px',(e.clientX/innerWidth*2-1).toFixed(3));book.style.setProperty('--py',(e.clientY/innerHeight*2-1).toFixed(3))},{passive:true});
   const openMenu=()=>{
-    if(opened)return;opened=true;
+    if(opened)return;opened=true;tOpen=performance.now();
     // centraliza e ajusta a página aberta em qualquer tela
     const rc=book.getBoundingClientRect(),w=book.offsetWidth,h=book.offsetHeight;
     const s=Math.min(1,innerWidth*.9/(2*w),innerHeight*.8/h);
@@ -26,10 +26,12 @@ if(intro&&!seen){
     book.style.setProperty('--ty',(innerHeight/2-(rc.top+rc.height/2)).toFixed(1)+'px');
     book.style.setProperty('--px',0);book.style.setProperty('--py',0);
     intro.classList.add('open');
-    setTimeout(()=>{const st=qs('#inStage').getBoundingClientRect();qs('#inStage').style.transformOrigin=(innerWidth/2-st.left)+'px '+(innerHeight/2-st.top)+'px';intro.classList.add('zoom')},2900);
-    setTimeout(finish,3700);
+    setTimeout(()=>intro.classList.add('flip'),2600);
+    setTimeout(()=>{const st=qs('#inStage').getBoundingClientRect();qs('#inStage').style.transformOrigin=(innerWidth/2-st.left)+'px '+(innerHeight/2-st.top)+'px';intro.classList.add('zoom')},4000);
+    setTimeout(finish,4700);
   };
   qs('#inOpen').addEventListener('click',openMenu);book.addEventListener('click',openMenu);
+  const t0=()=>performance.now();let tOpen=0;intro.addEventListener('click',()=>{if(opened&&tOpen&&performance.now()-tOpen>900)finish()});
   addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openMenu()}});
 }else{intro&&intro.remove();ready()}
 
