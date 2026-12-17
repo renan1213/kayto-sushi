@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 91">
+<title>Kayto Sushi</title>
+<defs><mask id="cut"><rect width="260" height="91" fill="white"/><path d="M0 66 237 24 240 32 0 72Z" fill="black"/></mask></defs>
+<g fill="#d92323" mask="url(#cut)" transform="skewX(-6)">
+<path d="M14 9h14v25l18-24q2-2 5-1l11 6-21 25 24 33-13 9-24-32v31H14Z"/>
+<path fill-rule="evenodd" d="M72 10h18l17 71H92l-3-16H72l-4 16H53Zm3 42h11l-5-25Z"/>
+<path d="M103 10h15l10 24 9-24h16l-18 42v29h-15V52Z"/>
+<path d="M153 10h37v14h-11v57h-15V24h-11Z"/>
+<path fill-rule="evenodd" d="M218 9q20 0 20 20v34q0 19-20 19h-4q-20 0-20-19V29q0-20 20-20Zm-1 14q-8 0-8 8v30q0 7 8 7t7-7V31q0-8-7-8Z"/>
+</g><path fill="#d92323" d="M2 71 249 24q4-1 5 3t-3 5L2 73Zm53 0 194-34q4-1 5 3t-3 4L55 73Z"/>
+</svg>

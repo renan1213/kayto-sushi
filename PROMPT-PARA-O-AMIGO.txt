@@ -1,0 +1,22 @@
+Leia este arquivo e o README antes de editar. Você recebeu o código de referência da Kayto, uma demonstração de sushi com montador embutido. Seu trabalho é criar um site original para a marca abaixo, usando a experiência de montagem como referência, sem copiar automaticamente nome, logo, história, paleta ou fotos da Kayto.
+
+BRIEFING
+- Marca: [NOME]
+- Segmento: [SUSHI, HAMBÚRGUER, PIZZA, AÇAÍ OU OUTRO]
+- Público/local: [PREENCHER]
+- Personalidade/cores/referências: [PREENCHER]
+- Produtos, porções e preços autorizados: [PREENCHER]
+- Formatos: [DELIVERY / RETIRADA / CONSUMO NO LOCAL]
+- Canal de pedido autorizado: [PREENCHER; VAZIO = MODO DEMO]
+- Fotos e logotipo autorizados: [PREENCHER]
+- Inspiração: https://kayto-sushi.wisedesign.chatgpt.site
+
+EXECUTE
+1. Analise o código e as imagens de site/. Identifique os componentes de entrada, cardápio, montador, compartimentos, caixa e rodapé. Copie para um projeto separado; preserve o original.
+2. Crie uma abertura com produto em destaque, duas ações claras (começar montagem e ver cardápio) e logo próprio. O montador deve estar na página, não escondido atrás de um botão ou enviado para outro site. O botão da abertura apenas rola até o montador.
+3. Use fotos grandes e legíveis. Cada produto deve aparecer inteiro e com o enquadramento certo. Na bandeja, embalagem ou prato, associe cada peça ao centro do seu compartimento no mesmo sistema de coordenadas e dimensione o conjunto inteiro com a tela; não posicione a comida solta sobre a foto. Confira capa, cards e montador. No celular, mantenha o disco, bandeja ou recipiente inteiro, com base e borda alinhadas e pratos dentro da área.
+4. Faça um montador funcional: passos apropriados ao segmento, botões +/- e desfazer, progresso, regras mínimas/máximas, subtotal em tempo real e resumo editável. Use embalagem correspondente (caixa de sushi, sacola da loja, caixa de pizza etc.) no lugar de um carrinho genérico, se combinar com a marca. Cardápio e montador precisam alimentar uma única sacola/caixa, sem dupla contagem. Armazene dinheiro em centavos. Anime a escolha sem atrasar o clique; se houver mão/hashi, dê tempo de perceber o movimento. Respeite prefers-reduced-motion.
+5. Se o formato incluir pedido na mesa, reutilize o montador e separe apenas a finalização: QR abre com uma mesa válida; delivery pede endereço e calcula a taxa conforme regras do lojista. Nunca trate o número recebido por URL como autenticado em produção. Se não houver dados, conexão com a cozinha ou autorização, simule e identifique como demonstração. Não colete endereço, nem envie pedido real numa demo. Não invente preço final, horário, estoque, taxa ou avaliações.
+6. Crie uma seção de história e um rodapé com personalidade: marca, links úteis e um elemento visual coerente. Use fotos autorizadas; rotule imagens geradas como ilustrativas. Não divulgue credenciais, dados privados nem publique como site oficial sem aprovação.
+7. Teste em 320, 390, 768 e 1440 px. Confira: abrir, entrar pelo botão da capa, adicionar do cardápio, montar uma caixa, desfazer, editar/remover, conferir totais e testar o modo de finalização. Inspecione no celular se nada corta ou flutua. Em seguida entregue o projeto, instruções pra rodar, e o que foi testado e o que ainda é simulação.
+
